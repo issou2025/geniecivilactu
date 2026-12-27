@@ -9,7 +9,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2026/12/14/infrastructure-on-the-ballot-whats-behind-midterm-wins-and-losses",
     "image": "https://www.asce.org/-/media/asce-images-and-files/og-images/asce.jpg",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -22,7 +22,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2026/12/18/civil-engineers-can-boost-safety-protect-infrastructure-by-improving-truck-parking",
     "image": "https://www.asce.org/-/media/asce-images-and-files/og-images/asce.jpg",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -35,7 +35,20 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.asce.org/publications-and-news/civil-engineering-source/sponsored-article/2026/12/14/engineering-innovation-and-sustainable-design-at-taoyuan-international-airport-terminal-3",
     "image": "https://www.asce.org/-/media/asce-images-and-files/og-images/asce.jpg",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
+    "language": "en"
+  },
+  {
+    "id": "civil-4cb5cbd4dcb1",
+    "source": "For Construction Pros",
+    "category": "Hydraulique",
+    "title_original": "Beyond Aerial: Drones Take Construction Surveys Underwater",
+    "summary_original": "Drone-mounted sonar helps engineers measure sediment buildup, assess pond capacity and improve stormwater maintenance planning...",
+    "title_fr": "Beyond Aerial: Drones Take Construction Surveys Underwater",
+    "summary_fr": "Drone-mounted sonar helps engineers measure sediment buildup, assess pond capacity and improve stormwater maintenance planning...",
+    "url": "https://www.forconstructionpros.com/construction-technology/surveying-layout/article/22979683/sph-engineering-underwater-surveys-made-easy-drone-bathymetry-technology",
+    "image": "",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -48,7 +61,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.worldcement.com/asia-pacific-rim/24122026/ultratech-cement-to-invest-rs-13-779-crores-in-indian-cement-production/",
     "image": "https://www.worldcement.com/_next/image/?url=https%3A%2F%2Fcdn.prod-pacms.com%2Fcommon%2Fnews%2Fcompany-business101.jpg&w=3840&q=75",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -61,7 +74,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.worldcement.com/the-americas/23122026/us-department-of-energy-restores-us189-million-award-for-brimstone-cement/",
     "image": "https://www.worldcement.com/_next/image/?url=https%3A%2F%2Fcdn.prod-pacms.com%2Fcommon%2Fnews%2Fus-dollar-02.jpg&w=3840&q=75",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -74,7 +87,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://cementamericas.com/category/news/latest/",
     "image": "https://cementoptimized.com/wp-content/uploads/2026/12/chart_1_cumulative_knowledge_attributable_loss-e1797626679592.jpg",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -87,7 +100,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://cementoptimized.com/2026/12/23/a-nation-divided-concrete-demand-depends-on-where-you-sell/",
     "image": "",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -100,7 +113,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://cementoptimized.com/2026/12/22/brimstone-announces-restored-189-million-grant/",
     "image": "",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -113,7 +126,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.bridgeweb.com/Bde-Presents-Bentley-Systems/8993",
     "image": "",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -126,7 +139,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.bridgeweb.com/UK-steel-bridge-installed-over-eight-days/9920",
     "image": "",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -139,7 +152,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.geoengineer.org/news/introducing-rsrunout-rocsciences-new-runout-simulation-software",
     "image": "",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -152,7 +165,7 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.geoengineer.org/news/geo5-2027-news-improvements",
     "image": "",
-    "published_at": "2026-12-26",
+    "published_at": "2026-12-27",
     "language": "en"
   },
   {
@@ -165,6 +178,45 @@
     "summary_fr": "Résumé non disponible",
     "url": "https://www.geoengineer.org/news/inside-the-ground-beneath-bolognas-two-towers-3d-model-pinpoints-570-kpa-stress-peak-under-leaning-garisenda",
     "image": "",
+    "published_at": "2026-12-27",
+    "language": "en"
+  },
+  {
+    "id": "civil-65e35c43a417",
+    "source": "For Construction Pros",
+    "category": "Innovation",
+    "title_original": "The Race to Replace Experience and Build Digital Skills in Construction",
+    "summary_original": "An aging workforce and rapid technology adoption are reshaping construction careers, putting digital training and knowledge transfer...",
+    "title_fr": "The Race to Replace Experience and Build Digital Skills in Construction",
+    "summary_fr": "An aging workforce and rapid technology adoption are reshaping construction careers, putting digital training and knowledge transfer...",
+    "url": "https://www.forconstructionpros.com/business/business-services/training-education/article/22979669/revizto-construction-skills-gap-digital-training-for-next-generation",
+    "image": "",
+    "published_at": "2026-12-26",
+    "language": "en"
+  },
+  {
+    "id": "civil-ffdc895ecbcf",
+    "source": "Highways Today",
+    "category": "Routes",
+    "title_original": "In-Car Typography and the Engineering of a Glance",
+    "summary_original": "In-Car Typography and the Engineering of a Glance On the Preston Bypass in 1958, drivers encountered a new kind of direction sign. The destination names used capitals and lowercase letters, and Jock Kinneir and…",
+    "title_fr": "In-Car Typography and the Engineering of a Glance",
+    "summary_fr": "In-Car Typography and the Engineering of a Glance On the Preston Bypass in 1958, drivers encountered a new kind of direction sign. The destination names used capitals and lowercase letters, and Jock Kinneir and…",
+    "url": "https://highways.today/2026/12/26/in-car-typography-and-the-engineering-of-a-glance/",
+    "image": "https://highways.today/wp-content/uploads/2026/12/Rainy-motorway-navigation-display.jpg",
+    "published_at": "2026-12-26",
+    "language": "en"
+  },
+  {
+    "id": "civil-4ea68ca41080",
+    "source": "Highways Today",
+    "category": "Routes",
+    "title_original": "How Seoul Began Mapping What Lay Beneath Its Streets",
+    "summary_original": "How Seoul Began Mapping What Lay Beneath Its Streets When Seoul began mapping its buried utilities in the late 1990s, some of the people sent out to survey them had only recently been looking for work. The Asian…",
+    "title_fr": "How Seoul Began Mapping What Lay Beneath Its Streets",
+    "summary_fr": "How Seoul Began Mapping What Lay Beneath Its Streets When Seoul began mapping its buried utilities in the late 1990s, some of the people sent out to survey them had only recently been looking for work. The Asian…",
+    "url": "https://highways.today/2026/12/26/how-seoul-began-mapping-what-lay-beneath-its-streets/",
+    "image": "https://highways.today/wp-content/uploads/2026/12/Mapping-Seouls-Underground-Utilities.jpg",
     "published_at": "2026-12-26",
     "language": "en"
   },
@@ -299,19 +351,6 @@
     "language": "en"
   },
   {
-    "id": "civil-e6409857c85b",
-    "source": "For Construction Pros",
-    "category": "Construction",
-    "title_original": "Construction AI in 2027: Connected Data and Trust Take Center Stage",
-    "summary_original": "AI agents could help contractors coordinate project changes, prevent costly rework and manage decisions across teams, but connected...",
-    "title_fr": "Construction AI in 2027: Connected Data and Trust Take Center Stage",
-    "summary_fr": "AI agents could help contractors coordinate project changes, prevent costly rework and manage decisions across teams, but connected...",
-    "url": "https://www.forconstructionpros.com/construction-technology/automation-and-ai/article/22979583/linarc-construction-ai-2027-connected-data-drives-trust",
-    "image": "",
-    "published_at": "2026-12-24",
-    "language": "en"
-  },
-  {
     "id": "civil-b7ab5281798b",
     "source": "Water Technology",
     "category": "Structures",
@@ -333,6 +372,19 @@
     "title_fr": "Petrobras and EDF to develop 167.4MW wind farm in Brazil",
     "summary_fr": "Petrobras has partnered with EDF power solutions to construct a 167.4MW wind power plant in the state of Bahia, with commissioning targeted for 2029.",
     "url": "https://www.power-technology.com/news/petrobras-edf-167-4mw-wind-farm-bahia/",
+    "image": "",
+    "published_at": "2026-12-24",
+    "language": "en"
+  },
+  {
+    "id": "civil-e6409857c85b",
+    "source": "For Construction Pros",
+    "category": "Construction",
+    "title_original": "Construction AI in 2027: Connected Data and Trust Take Center Stage",
+    "summary_original": "AI agents could help contractors coordinate project changes, prevent costly rework and manage decisions across teams, but connected...",
+    "title_fr": "Construction AI in 2027: Connected Data and Trust Take Center Stage",
+    "summary_fr": "AI agents could help contractors coordinate project changes, prevent costly rework and manage decisions across teams, but connected...",
+    "url": "https://www.forconstructionpros.com/construction-technology/automation-and-ai/article/22979583/linarc-construction-ai-2027-connected-data-drives-trust",
     "image": "",
     "published_at": "2026-12-24",
     "language": "en"
@@ -533,19 +585,6 @@
     "language": "en"
   },
   {
-    "id": "civil-e57379b29fd8",
-    "source": "For Construction Pros",
-    "category": "Construction",
-    "title_original": "Forsured Launches Insurance Compliance Platform for General Contractors",
-    "summary_original": "Forsured uses AI to verify subcontractor insurance coverage, track policy changes and flag compliance gaps throughout construction...",
-    "title_fr": "Forsured Launches Insurance Compliance Platform for General Contractors",
-    "summary_fr": "Forsured uses AI to verify subcontractor insurance coverage, track policy changes and flag compliance gaps throughout construction...",
-    "url": "https://www.forconstructionpros.com/business/business-services/financing-insurance-leasing/article/22979600/forsured-forsured-insurance-compliance-platform-for-contractors",
-    "image": "",
-    "published_at": "2026-12-23",
-    "language": "en"
-  },
-  {
     "id": "civil-86a1f705d29e",
     "source": "Water Technology",
     "category": "Construction",
@@ -646,6 +685,19 @@
     "summary_fr": "Limited competition in essential equipment markets is squeezing local governments. “We refuse to let private greed take advantage of the public good,” Boston’s mayor says.",
     "url": "https://www.smartcitiesdive.com/news/as-fire-truck-costs-and-wait-times-soar-mayors-push-for-antitrust-action/886715/",
     "image": "https://imgproxy.divecdn.com/LmK6JZxor2P7by9YtzY_wGTkHm4ZiyiNSRRT6CZMWxI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA1MzkwMzc2LmpwZw==.webp",
+    "published_at": "2026-12-23",
+    "language": "en"
+  },
+  {
+    "id": "civil-e57379b29fd8",
+    "source": "For Construction Pros",
+    "category": "Construction",
+    "title_original": "Forsured Launches Insurance Compliance Platform for General Contractors",
+    "summary_original": "Forsured uses AI to verify subcontractor insurance coverage, track policy changes and flag compliance gaps throughout construction...",
+    "title_fr": "Forsured Launches Insurance Compliance Platform for General Contractors",
+    "summary_fr": "Forsured uses AI to verify subcontractor insurance coverage, track policy changes and flag compliance gaps throughout construction...",
+    "url": "https://www.forconstructionpros.com/business/business-services/financing-insurance-leasing/article/22979600/forsured-forsured-insurance-compliance-platform-for-contractors",
+    "image": "",
     "published_at": "2026-12-23",
     "language": "en"
   },
@@ -2024,58 +2076,6 @@
     "summary_fr": "A U.S. district judge handed the Chamber of Commerce and employer groups a win by eliminating the rule that allowed third party representatives to join in on jobsite inspections.",
     "url": "https://www.constructiondive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886334/",
     "image": "https://imgproxy.divecdn.com/ykvhGog6iwFBQ_GWSqFMxjsmdamz-MATmL0Y9c2UCqI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTk5MzUxMDA2XzEuanBn.webp",
-    "published_at": "2026-12-18",
-    "language": "en"
-  },
-  {
-    "id": "civil-4c44cd8b4aec",
-    "source": "Construction Dive",
-    "category": "Structures",
-    "title_original": "STO Building Group names new CEO",
-    "summary_original": "Current chief executive Robert Mullen will retire after four decades in the construction industry. He’ll be succeeded by STO President Paul Drecksel, a former construction attorney.",
-    "title_fr": "STO Building Group names new CEO",
-    "summary_fr": "Current chief executive Robert Mullen will retire after four decades in the construction industry. He’ll be succeeded by STO President Paul Drecksel, a former construction attorney.",
-    "url": "https://www.constructiondive.com/news/sto-building-group-new-ceo/886321/",
-    "image": "https://imgproxy.divecdn.com/ynX3l5KvZTS_o0GlWe-iNlKG_aqFnRVWEMcQfu9Wsl4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Qcm92by1BaXJwb3J0LVRvcHBpbmctT3V0LUxheXRvbi1Db25zdHJ1Y3Rpb24tMi5qcGc=.webp",
-    "published_at": "2026-12-18",
-    "language": "en"
-  },
-  {
-    "id": "civil-605b0d55e2ba",
-    "source": "Construction Dive",
-    "category": "Construction",
-    "title_original": "Waabi autonomous trucks delivering cement for Crusoe data center project",
-    "summary_original": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
-    "title_fr": "Waabi autonomous trucks delivering cement for Crusoe data center project",
-    "summary_fr": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
-    "url": "https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/",
-    "image": "",
-    "published_at": "2026-12-18",
-    "language": "en"
-  },
-  {
-    "id": "civil-c276bc861664",
-    "source": "Construction Management / CIOB",
-    "category": "Construction",
-    "title_original": "ICYMI: editor’s picks of 2026’s best digital construction stories",
-    "summary_original": "Using Fortnite for virtual walk-throughs, mice maintaining the Large Hadron Collider and a day on a AI-enabled site: catch up with some of the best digital construction stories you might have missed. The post ICYMI:…",
-    "title_fr": "ICYMI: editor’s picks of 2026’s best digital construction stories",
-    "summary_fr": "Using Fortnite for virtual walk-throughs, mice maintaining the Large Hadron Collider and a day on a AI-enabled site: catch up with some of the best digital construction stories you might have missed. The post ICYMI:…",
-    "url": "https://constructionmanagement.co.uk/icymi-editors-picks-of-2026s-best-digital-construction-stories/",
-    "image": "https://constructionmanagement.co.uk/wp-content/uploads/2026/04/dreamstime_m_357712917-600x338.jpg",
-    "published_at": "2026-12-18",
-    "language": "en"
-  },
-  {
-    "id": "civil-152b9215e740",
-    "source": "World Construction Network",
-    "category": "Structures",
-    "title_original": "Züblin wins $322m contract to build new hospital in Germany",
-    "summary_original": "Züblin has been awarded a €300m ($322m) contract to design and build the new Klinikum Hochrhein hospital in Albbruck, Germany.",
-    "title_fr": "Züblin wins $322m contract to build new hospital in Germany",
-    "summary_fr": "Züblin has been awarded a €300m ($322m) contract to design and build the new Klinikum Hochrhein hospital in Albbruck, Germany.",
-    "url": "https://www.worldconstructionnetwork.com/news/zublin-contract-build-hospital-germany/",
-    "image": "",
     "published_at": "2026-12-18",
     "language": "en"
   }
